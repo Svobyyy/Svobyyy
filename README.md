@@ -2,7 +2,7 @@
 
 # Hello! 👋 I'm Matěj
 #### Fullstack Developer from Czechia
-##### I'm a 23-year-old Applied Informatics student at UJEP University.
+##### I'm a 23 year old Applied Informatics student at UJEP University.
 
 I enjoy coding, learning about new technologies and understanding how things work.
 
