@@ -1,12 +1,14 @@
 <div align="center">
 
-# Hello!👋 I’m Matěj
-#### A Passionate Fullstack and Aspiring 3D Developer from Czechia
-##### I'm a 21-year-old student at UJEP University. <br/><br/>
-Dedicated to expanding my knowledge in IT and diving deep into the complex world of computers. <br/>
-My goal is to thoroughly understand the technologies I use, down to the finest details.<br/><br/>
-With a strong enthusiasm for creating captivating and immersive experiences,<br/>
-I'm actively learning both 3D development and its integration into web projects.
+# Hello! 👋 I'm Matěj
+#### Fullstack Developer from Czechia
+##### I'm a 23-year-old Applied Informatics student at UJEP University.
+
+I enjoy coding, learning about new technologies and understanding how things work.
+
+I'm interested in both frontend and backend development, building web and mobile applications and working on projects that challenge me.
+
+My goal is to keep improving as a developer and understand the technologies I work with rather than just knowing how to use them.
 
 [Something About Me](#something-about-me) •
 [Work Experience](#some-of-my-freelance-work) •
